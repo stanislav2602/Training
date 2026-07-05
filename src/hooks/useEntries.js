@@ -13,7 +13,9 @@ export function useEntries() {
       try {
         const parsed = JSON.parse(stored);
         if (Array.isArray(parsed) && parsed.length) return parsed;
-      } catch (_) {}
+      } catch (error) {
+        console.warn('Ошибка парсинга данных:', error);
+      }
     }
     return INITIAL_ENTRIES;
   });
