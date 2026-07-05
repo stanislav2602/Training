@@ -1,0 +1,90 @@
+.table-container {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e8ecf0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+thead {
+  background: #f8f9fc;
+}
+
+th {
+  text-align: left;
+  padding: 10px 16px;
+  color: #4a5a6a;
+  font-weight: 600;
+  font-size: 13px;
+  border-bottom: 2px solid #e8ecf0;
+}
+
+td {
+  padding: 10px 16px;
+  border-bottom: 1px solid #eef1f5;
+  vertical-align: middle;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+.col-date {
+  width: 40%;
+}
+
+.col-km {
+  width: 30%;
+}
+
+.col-actions {
+  width: 30%;
+  text-align: right;
+}
+
+.km-value {
+  font-weight: 500;
+  color: #1a2634;
+}
+
+.empty-message {
+  text-align: center;
+  color: #8a9aa8;
+  padding: 30px 0 !important;
+  font-style: italic;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 0 4px;
+  color: #8a9aa8;
+  transition: 0.15s;
+  margin-left: 8px;
+}
+
+.action-btn:hover {
+  color: #1a2634;
+}
+
+.action-btn.delete:hover {
+  color: #dc3545;
+}
+
+.action-btn.edit:hover {
+  color: #4a90d9;
+}
+
+tr.editing {
+  background: #f0f7ff;
+}
+
+tr.editing td {
+  border-bottom-color: #b8d4f0;
+}
